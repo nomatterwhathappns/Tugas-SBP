@@ -1,0 +1,170 @@
+{
+  "project": "MalwareGuard",
+  "schema_version": "1.0",
+  "method": "Bayes theorem; multi-evidence approximation using Naive Bayes conditional independence",
+  "probability_note": "Priors and likelihoods are initial expert-judgment assumptions for an academic prototype. They are not measured prevalence rates or empirically validated likelihoods.",
+  "priors": {
+    "TROJAN": 0.2,
+    "RANSOMWARE": 0.2,
+    "SPYWARE": 0.2,
+    "ADWARE": 0.2,
+    "WORM": 0.2
+  },
+  "malware_types": [
+    {
+      "id": "TROJAN",
+      "name": "Trojan",
+      "description": "Malware disguised as legitimate software."
+    },
+    {
+      "id": "RANSOMWARE",
+      "name": "Ransomware",
+      "description": "Malware that blocks access to data or systems, commonly by encrypting files and demanding payment."
+    },
+    {
+      "id": "SPYWARE",
+      "name": "Spyware",
+      "description": "Malware designed to monitor activity and collect information."
+    },
+    {
+      "id": "ADWARE",
+      "name": "Adware",
+      "description": "Software that delivers unwanted advertising and may redirect browsing."
+    },
+    {
+      "id": "WORM",
+      "name": "Worm",
+      "description": "Standalone malware capable of self-replication and spreading between devices."
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "E1",
+      "name": "Perangkat melambat atau sering crash",
+      "likelihoods": {
+        "TROJAN": 0.35,
+        "RANSOMWARE": 0.3,
+        "SPYWARE": 0.4,
+        "ADWARE": 0.35,
+        "WORM": 0.45
+      }
+    },
+    {
+      "id": "E2",
+      "name": "Iklan/pop-up muncul tanpa diminta",
+      "likelihoods": {
+        "TROJAN": 0.15,
+        "RANSOMWARE": 0.05,
+        "SPYWARE": 0.2,
+        "ADWARE": 0.85,
+        "WORM": 0.1
+      }
+    },
+    {
+      "id": "E3",
+      "name": "Homepage berubah atau browser melakukan redirect",
+      "likelihoods": {
+        "TROJAN": 0.25,
+        "RANSOMWARE": 0.05,
+        "SPYWARE": 0.25,
+        "ADWARE": 0.75,
+        "WORM": 0.1
+      }
+    },
+    {
+      "id": "E4",
+      "name": "Program/proses tak dikenal muncul setelah menjalankan file dari sumber tak tepercaya",
+      "likelihoods": {
+        "TROJAN": 0.75,
+        "RANSOMWARE": 0.2,
+        "SPYWARE": 0.35,
+        "ADWARE": 0.25,
+        "WORM": 0.2
+      }
+    },
+    {
+      "id": "E5",
+      "name": "File tak dapat dibuka/terenkripsi dan muncul pesan tebusan",
+      "likelihoods": {
+        "TROJAN": 0.01,
+        "RANSOMWARE": 0.98,
+        "SPYWARE": 0.01,
+        "ADWARE": 0.01,
+        "WORM": 0.01
+      }
+    },
+    {
+      "id": "E6",
+      "name": "Aktivitas kamera/mikrofon atau tindakan perangkat tak dikenal",
+      "likelihoods": {
+        "TROJAN": 0.25,
+        "RANSOMWARE": 0.05,
+        "SPYWARE": 0.85,
+        "ADWARE": 0.05,
+        "WORM": 0.1
+      }
+    },
+    {
+      "id": "E7",
+      "name": "Aktivitas jaringan meningkat tanpa alasan yang jelas",
+      "likelihoods": {
+        "TROJAN": 0.45,
+        "RANSOMWARE": 0.15,
+        "SPYWARE": 0.65,
+        "ADWARE": 0.2,
+        "WORM": 0.75
+      }
+    },
+    {
+      "id": "E8",
+      "name": "Antivirus/fitur keamanan tiba-tiba nonaktif atau tak dapat dijalankan",
+      "likelihoods": {
+        "TROJAN": 0.45,
+        "RANSOMWARE": 0.4,
+        "SPYWARE": 0.45,
+        "ADWARE": 0.2,
+        "WORM": 0.4
+      }
+    },
+    {
+      "id": "E9",
+      "name": "Aktivitas login atau perubahan kata sandi akun tidak dikenali",
+      "likelihoods": {
+        "TROJAN": 0.45,
+        "RANSOMWARE": 0.25,
+        "SPYWARE": 0.6,
+        "ADWARE": 0.05,
+        "WORM": 0.25
+      }
+    },
+    {
+      "id": "E10",
+      "name": "Program/file mencurigakan terlihat menyebar di beberapa perangkat jaringan",
+      "likelihoods": {
+        "TROJAN": 0.2,
+        "RANSOMWARE": 0.1,
+        "SPYWARE": 0.15,
+        "ADWARE": 0.1,
+        "WORM": 0.9
+      }
+    }
+  ],
+  "references": [
+    {
+      "title": "Canadian Centre for Cyber Security - Protect your organization from malware",
+      "url": "https://www.cyber.gc.ca/en/guidance/protect-your-organization-malware-itsap00057"
+    },
+    {
+      "title": "Australian Cyber Security Centre - Learn about malware",
+      "url": "https://www.cyber.gov.au/learn-about-malware"
+    },
+    {
+      "title": "Australian Cyber Security Centre - Detect and remove malware",
+      "url": "https://www.cyber.gov.au/guidance/detect-and-remove-malware"
+    },
+    {
+      "title": "MITRE ATT&CK",
+      "url": "https://attack.mitre.org/techniques/"
+    }
+  ]
+}
