@@ -2,7 +2,7 @@
   "project": "MalwareGuard",
   "schema_version": "1.0",
   "method": "Bayes theorem; multi-evidence approximation using Naive Bayes conditional independence",
-  "probability_note": "Priors and likelihoods are initial expert-judgment assumptions for an academic prototype. They are not measured prevalence rates or empirically validated likelihoods.",
+  "probability_note": "Priors and likelihoods are provisional illustrative design assumptions for an academic prototype. They are not measured prevalence rates, empirically validated likelihoods, or values supplied by a confirmed domain expert. They require review by the lecturer/domain expert or calibration against a labeled dataset.",
   "priors": {
     "TROJAN": 0.2,
     "RANSOMWARE": 0.2,
