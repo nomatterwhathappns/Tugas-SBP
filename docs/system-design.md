@@ -70,9 +70,9 @@ Implementasi menggunakan log-probability agar perkalian banyak likelihood tidak 
 
 ## 8. Dasar nilai probabilitas
 - Prior awal dibuat sama (0,20 per hipotesis) sebagai baseline prototipe, bukan klaim prevalensi malware.
-- Likelihood awal dalam data/knowledge_base.json merupakan asumsi penilaian pakar untuk demonstrasi akademik.
+- Likelihood awal dalam data/knowledge_base.json merupakan asumsi ilustratif rancangan untuk demonstrasi akademik; belum divalidasi oleh pakar/domain expert.
 - Nilai likelihood disusun berdasarkan kecocokan gejala dengan deskripsi perilaku malware dalam referensi publik, tetapi bukan frekuensi empiris yang diukur dari dataset.
-- Nilai harus ditinjau dosen/pakar atau dikalibrasi dengan dataset berlabel sebelum klaim akurasi dibuat.
+- Nilai perlu ditinjau dosen/pakar atau dikalibrasi dengan dataset berlabel sebelum klaim akurasi dibuat.
 - Asumsi independensi antar-gejala adalah penyederhanaan; gejala nyata dapat saling berkorelasi.
 
 ## 9. Rekomendasi aman
