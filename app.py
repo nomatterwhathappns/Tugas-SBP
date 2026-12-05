@@ -71,6 +71,7 @@ elif page == "Diagnosis":
         if not selected:
             st.error("Pilih minimal satu gejala sebelum memproses diagnosis.")
             st.session_state.pop("diagnosis_result", None)
+            st.session_state.pop("diagnosis_selected", None)
         else:
             try:
                 st.session_state["diagnosis_result"] = diagnose(selected, KB)
@@ -78,7 +79,9 @@ elif page == "Diagnosis":
             except (ValueError, KnowledgeBaseError) as error:
                 st.error(str(error))
     results = st.session_state.get("diagnosis_result")
-    if results:
+    if results and selected != st.session_state.get("diagnosis_selected", []):
+        st.info("Pilihan gejala berubah. Tekan **Proses diagnosis** lagi untuk memperbarui hasil.")
+    elif results:
         st.divider()
         st.subheader("Hasil diagnosis")
         top = results[0]
