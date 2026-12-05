@@ -19,6 +19,11 @@ MalwareGuard adalah prototipe Sistem Berbasis Pengetahuan untuk diagnosis awal b
 ## Catatan metodologi
 Nilai prior dan likelihood pada basis pengetahuan awal adalah asumsi ilustratif rancangan untuk prototipe akademik, belum divalidasi oleh pakar, bukan statistik prevalensi malware atau hasil pengukuran dataset. Nilai perlu ditinjau/dikonsultasikan kepada dosen atau pakar dan divalidasi sebelum hasil ditafsirkan sebagai akurasi empiris. Perhitungan multi-gejala memakai asumsi independensi bersyarat (Naive Bayes).
 
+## Verifikasi awal mesin inferensi
+- 9 unit test mesin Bayes lulus pada pengujian lokal.
+- Skenario E5, E2+E3, E6, E10 menghasilkan hipotesis tertinggi sesuai rancangan.
+- Antarmuka Streamlit belum dijalankan di browser; perlu uji lokal setelah dependensi dipasang.
+
 ## Struktur awal
 - `app.py` — antarmuka aplikasi Streamlit
 - `core/bayes.py` — mesin inferensi
