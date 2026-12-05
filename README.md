@@ -11,7 +11,7 @@ MalwareGuard adalah prototipe Sistem Berbasis Pengetahuan untuk diagnosis awal b
 ## Tahapan
 - [x] Tahap 1 — Rancangan sistem dan basis pengetahuan awal
 - [x] Tahap 2 — Mesin inferensi Bayes dan unit test awal
-- [ ] Tahap 3 — Antarmuka Streamlit
+- [x] Tahap 3 — Antarmuka Streamlit
 - [ ] Tahap 4 — Pengujian skenario dan verifikasi manual
 - [ ] Tahap 5 — Flowchart, poster, dan laporan
 - [ ] Tahap 6 — Video presentasi
