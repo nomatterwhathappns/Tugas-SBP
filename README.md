@@ -12,8 +12,8 @@ MalwareGuard adalah prototipe Sistem Berbasis Pengetahuan untuk diagnosis awal b
 - [x] Tahap 1 — Rancangan sistem dan basis pengetahuan awal
 - [x] Tahap 2 — Implementasi mesin inferensi Bayes dan penyusunan unit test
 - [x] Tahap 3 — Antarmuka Streamlit
-- [ ] Tahap 4 — Pengujian skenario dan verifikasi manual
-- [ ] Tahap 5 — Flowchart, poster, dan laporan
+- [ ] Tahap 4 — Pengujian skenario dan verifikasi manual (masih perlu pengujian interaksi dan perhitungan manual)
+- [~] Tahap 5 — Flowchart dan poster tersedia; laporan masih berupa draft
 - [ ] Tahap 6 — Video presentasi
 
 ## Catatan metodologi
@@ -22,7 +22,7 @@ Nilai prior dan likelihood pada basis pengetahuan awal adalah asumsi ilustratif 
 ## Verifikasi awal mesin inferensi
 - 9 unit test mesin Bayes lulus pada pengujian lokal.
 - Skenario E5, E2+E3, E6, E10 menghasilkan hipotesis tertinggi sesuai rancangan.
-- Antarmuka Streamlit belum dijalankan di browser; perlu uji lokal setelah dependensi dipasang.
+- Pengguna telah berhasil menjalankan aplikasi Streamlit secara lokal; pengujian seluruh interaksi dan skenario masih perlu dilanjutkan.
 
 ## Struktur awal
 - `app.py` — antarmuka aplikasi Streamlit
