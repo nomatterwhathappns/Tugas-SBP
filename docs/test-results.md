@@ -31,8 +31,8 @@ Angka di atas adalah output model dari asumsi likelihood prototipe, bukan probab
 
 ## Batas validasi
 - Sintaks sumber antarmuka Streamlit telah diperiksa.
-- Aplikasi Streamlit belum dijalankan dalam lingkungan pemeriksaan ini karena paket Streamlit belum tersedia.
-- Belum dilakukan pengujian usability dengan pengguna.
+- Pengguna telah mengonfirmasi aplikasi Streamlit berhasil dijalankan secara lokal. Pengujian fungsional menyeluruh terhadap seluruh interaksi dan skenario masih perlu dilakukan.
+- Belum dilakukan pengujian usability yang terstruktur dengan beberapa pengguna.
 - Belum ada dataset berlabel untuk mengukur akurasi, precision, recall, atau confusion matrix.
 - Nilai prior dan likelihood masih perlu ditinjau bersama dosen/pakar.
 
