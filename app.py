@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent
 with (ROOT / "data" / "knowledge_base.json").open(encoding="utf-8") as file:
     KB = json.load(file)
 
-st.set_page_config(page_title="MalwareGuard", page_icon="🛡️", layout="wide")
+st.set_page_config(page_title="MalwareGuard", layout="wide")
 
 st.markdown("""
 <style>
@@ -23,7 +23,7 @@ h1,h2,h3 {font-family:'Space Grotesk',sans-serif}
 """, unsafe_allow_html=True)
 
 def header():
-    st.markdown('<div class="hero"><small>KNOWLEDGE-BASED SYSTEM · BAYES INFERENCE</small><h1>🛡️ MalwareGuard</h1><p>Diagnosis awal ancaman malware berdasarkan gejala yang kamu amati.</p></div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero"><small>KNOWLEDGE-BASED SYSTEM · BAYES INFERENCE</small><h1>MalwareGuard</h1><p>Diagnosis awal ancaman malware berdasarkan gejala yang kamu amati.</p></div>', unsafe_allow_html=True)
 
 def disclaimer():
     st.info("MalwareGuard bukan antivirus dan tidak memindai perangkat. Hasilnya adalah estimasi berdasarkan gejala dan basis pengetahuan, bukan konfirmasi infeksi.")
@@ -39,7 +39,7 @@ def recommendations(malware_id):
     return items.get(malware_id, ["Jalankan pemeriksaan keamanan menggunakan perangkat lunak tepercaya."])
 
 with st.sidebar:
-    st.markdown("## 🛡️ MalwareGuard")
+    st.markdown("## MalwareGuard")
     page = st.radio("Navigasi", ["Beranda", "Diagnosis", "Metode Bayes", "Basis Pengetahuan", "Tentang"])
     st.caption("Prototipe akademik — bukan antivirus.")
 
